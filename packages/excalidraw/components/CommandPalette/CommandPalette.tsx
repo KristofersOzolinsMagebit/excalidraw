@@ -559,6 +559,18 @@ function CommandPaletteInner({
             }));
           },
         },
+        {
+          label: `${t("toolBar.table")}...`,
+          category: DEFAULT_CATEGORIES.tools,
+          icon: gridIcon,
+          viewMode: false,
+          perform: () => {
+            setAppState((state) => ({
+              ...state,
+              openDialog: { name: "table" },
+            }));
+          },
+        },
         // {
         //   label: `${t("toolBar.magicframe")}...`,
         //   category: DEFAULT_CATEGORIES.tools,

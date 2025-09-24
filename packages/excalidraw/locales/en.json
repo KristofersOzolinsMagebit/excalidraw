@@ -305,6 +305,7 @@
     "hand": "Hand (panning tool)",
     "extraTools": "More tools",
     "mermaidToExcalidraw": "Mermaid to Excalidraw",
+    "table": "Table",
     "convertElementType": "Toggle shape type"
   },
   "element": {
@@ -604,6 +605,13 @@
     "description": "Currently only <flowchartLink>Flowchart</flowchartLink>,<sequenceLink> Sequence, </sequenceLink> and <classLink>Class </classLink>Diagrams are supported. The other types will be rendered as image in Excalidraw.",
     "syntax": "Mermaid Syntax",
     "preview": "Preview"
+  },
+  "table": {
+    "title": "Create table",
+    "description": "Enter number of rows and columns",
+    "rows": "Rows",
+    "columns": "Columns",
+    "button": "Insert"
   },
   "quickSearch": {
     "placeholder": "Quick search"
